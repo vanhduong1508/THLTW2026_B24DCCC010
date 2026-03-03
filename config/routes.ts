@@ -49,11 +49,24 @@
 		component: './BaiTap1',
 	},
 
+	// {
+	// 	path: '/baitap2',
+	// 	name: 'BaiTap2',
+	// 	icon: 'OrderedListOutlined',
+	// 	component: './BaiTap2',
+	// },
+
 	{
-		path: '/baitap2',
-		name: 'BaiTap2',
+		path: '/th01-bt1',
+		name: 'Bài 1 - Bài Thực Hành 01',
 		icon: 'OrderedListOutlined',
-		component: './BaiTap2',
+		component: './th01-bt1',
+	},
+	{
+		path: '/th01-bt2',
+		name: 'Bài 2 - Bài Thực Hành 01',
+		icon: 'OrderedListOutlined',
+		component: './th01-bt2',
 	},
 
 	// DANH MUC HE THONG
