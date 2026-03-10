@@ -69,6 +69,19 @@
 		component: './th01-bt2',
 	},
 
+	{
+		path: '/th02-bt1',
+		name: 'Bài 1 - Bài Thực Hành 02',
+		icon: 'OrderedListOutlined',
+		component: './th02-bt1',
+	},
+	{
+		path: '/th02-bt2',
+		name: 'Bài 2 - Bài Thực Hành 02',
+		icon: 'OrderedListOutlined',
+		component: './th02-bt2',
+	},
+
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
