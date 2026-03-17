@@ -1,12 +1,12 @@
 import { PlusOutlined } from '@ant-design/icons';
 import { Button, Input, Space } from 'antd';
 import { useState } from 'react';
-import { useModel } from 'umi';
+import * as umi from 'umi';
 import DrawerSanPham from './components/DrawerSanPham';
 import BangSanPham from './components/Table';
 
 const TrangSanPham = () => {
-	const { danhSachSanPham } = useModel('BaiTap1.sanpham');
+	const { danhSachSanPham } = umi.useModel('BaiTap1.sanpham');
 
 	const [searchText, setSearchText] = useState<string>('');
 	const [moDrawer, setMoDrawer] = useState<boolean>(false);

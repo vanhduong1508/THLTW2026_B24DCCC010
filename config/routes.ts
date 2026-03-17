@@ -97,6 +97,39 @@
 	// },
 
 	{
+		path: '/booking',
+		name: 'Thực hành 03 - Quản lý lịch hẹn',
+		icon: 'CalendarOutlined',
+		routes: [
+			{
+				path: '/booking/staff',
+				name: 'Nhân viên',
+				component: './Booking/Staff',
+			},
+			{
+				path: '/booking/services',
+				name: 'Dịch vụ',
+				component: './Booking/Services',
+			},
+			{
+				path: '/booking/appointments',
+				name: 'Lịch hẹn',
+				component: './Booking/Appointments',
+			},
+			{
+				path: '/booking/reviews',
+				name: 'Đánh giá',
+				component: './Booking/Reviews',
+			},
+			{
+				path: '/booking/statistics',
+				name: 'Thống kê',
+				component: './Booking/Statistics',
+			},
+		],
+	},
+
+	{
 		path: '/notification',
 		routes: [
 			{

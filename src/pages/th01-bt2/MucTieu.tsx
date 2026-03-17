@@ -1,6 +1,7 @@
 import { Button, InputNumber, message, Select } from 'antd';
 import dayjs from 'dayjs';
 import { useEffect, useState } from 'react';
+// eslint-disable-next-line @typescript-eslint/consistent-type-imports
 import { lay, luu } from './storage';
 import { Lich, Mon, Muc } from './types';
 
