@@ -57,29 +57,38 @@
 	// },
 
 	{
-		path: '/th01-bt1',
-		name: 'Bài 1 - Bài Thực Hành 01',
-		icon: 'OrderedListOutlined',
-		component: './th01-bt1',
+		path: '/thuc-hanh-01',
+		name: 'Thực hành 01',
+		icon: 'ReadOutlined',
+		routes: [
+			{
+				path: '/thuc-hanh-01/bt1',
+				name: 'Bài tập 1',
+				component: './th01-bt1',
+			},
+			{
+				path: '/thuc-hanh-01/bt2',
+				name: 'Bài tập 2',
+				component: './th01-bt2',
+			},
+		],
 	},
 	{
-		path: '/th01-bt2',
-		name: 'Bài 2 - Bài Thực Hành 01',
-		icon: 'OrderedListOutlined',
-		component: './th01-bt2',
-	},
-
-	{
-		path: '/th02-bt1',
-		name: 'Bài 1 - Bài Thực Hành 02',
-		icon: 'OrderedListOutlined',
-		component: './th02-bt1',
-	},
-	{
-		path: '/th02-bt2',
-		name: 'Bài 2 - Bài Thực Hành 02',
-		icon: 'OrderedListOutlined',
-		component: './th02-bt2',
+		path: '/thuc-hanh-02',
+		name: 'Thực hành 02',
+		icon: 'ReadOutlined',
+		routes: [
+			{
+				path: '/thuc-hanh-02/bt1',
+				name: 'Bài tập 1',
+				component: './th02-bt1',
+			},
+			{
+				path: '/thuc-hanh-02/bt2',
+				name: 'Bài tập 2',
+				component: './th02-bt2',
+			},
+		],
 	},
 
 	// DANH MUC HE THONG
@@ -104,27 +113,60 @@
 			{
 				path: '/booking/staff',
 				name: 'Nhân viên',
-				component: './Booking/Staff',
+				component: './th03/Staff',
 			},
 			{
 				path: '/booking/services',
 				name: 'Dịch vụ',
-				component: './Booking/Services',
+				component: './th03/Services',
 			},
 			{
 				path: '/booking/appointments',
 				name: 'Lịch hẹn',
-				component: './Booking/Appointments',
+				component: './th03/Appointments',
 			},
 			{
 				path: '/booking/reviews',
 				name: 'Đánh giá',
-				component: './Booking/Reviews',
+				component: './th03/Reviews',
 			},
 			{
 				path: '/booking/statistics',
 				name: 'Thống kê',
-				component: './Booking/Statistics',
+				component: './th03/Statistics',
+			},
+		],
+	},
+
+	{
+		path: '/van-bang',
+		name: 'Thực hành 04 - Quản lý văn bằng',
+		icon: 'SolutionOutlined',
+		routes: [
+			{
+				path: '/van-bang/so-van-bang',
+				name: 'Sổ văn bằng',
+				component: './th04/SoVanBang',
+			},
+			{
+				path: '/van-bang/quyet-dinh',
+				name: 'Quyết định tốt nghiệp',
+				component: './th04/QuyetDinhTotNghiep',
+			},
+			{
+				path: '/van-bang/cau-hinh',
+				name: 'Cấu hình phụ lục',
+				component: './th04/CauHinhPhuLuc',
+			},
+			{
+				path: '/van-bang/thong-tin',
+				name: 'Thông tin văn bằng',
+				component: './th04/ThongTinVanBang',
+			},
+			{
+				path: '/van-bang/tra-cuu',
+				name: 'Tra cứu văn bằng',
+				component: './th04/TraCuu',
 			},
 		],
 	},

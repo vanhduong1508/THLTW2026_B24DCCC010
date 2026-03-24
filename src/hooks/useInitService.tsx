@@ -9,36 +9,55 @@ const useInitService = (url: string, ip?: string) => {
 		path?: string,
 		isAbsolutePath?: boolean,
 	) => {
-		const finalPath = isAbsolutePath ? `${finalIp}/${path}` : `${finalIp}/${url}/${path ?? ''}`;
+		const isMock = url.startsWith('api/') || url.startsWith('/api/');
+		const finalPath = isAbsolutePath
+			? `${finalIp}/${path}`
+			: isMock
+			? `/${url.replace(/^\//, '')}/${path ?? ''}`
+			: `${finalIp}/${url}/${path ?? ''}`;
 		return axios.get(finalPath, { params: payload });
 	};
 
 	const postService = (payload: any) => {
-		return axios.post(`${finalIp}/${url}`, payload);
+		const isMock = url.startsWith('api/') || url.startsWith('/api/');
+		const finalPath = isMock ? `/${url.replace(/^\//, '')}` : `${finalIp}/${url}`;
+		return axios.post(finalPath, payload);
 	};
 
 	const putService = (id: string | number, payload: any) => {
-		return axios.put(`${finalIp}/${url}/${id}`, payload);
+		const isMock = url.startsWith('api/') || url.startsWith('/api/');
+		const finalPath = isMock ? `/${url.replace(/^\//, '')}/${id}` : `${finalIp}/${url}/${id}`;
+		return axios.put(finalPath, payload);
 	};
 
 	const putManyService = (ids: (string | number)[], update: any) => {
-		return axios.put(`${finalIp}/${url}/many/ids`, { ids, update });
+		const isMock = url.startsWith('api/') || url.startsWith('/api/');
+		const finalPath = isMock ? `/${url.replace(/^\//, '')}/many/ids` : `${finalIp}/${url}/many/ids`;
+		return axios.put(finalPath, { ids, update });
 	};
 
 	const deleteService = (id: string | number, silent?: boolean) => {
-		return axios.delete(`${finalIp}/${url}/${id}`, { data: { silent } });
+		const isMock = url.startsWith('api/') || url.startsWith('/api/');
+		const finalPath = isMock ? `/${url.replace(/^\//, '')}/${id}` : `${finalIp}/${url}/${id}`;
+		return axios.delete(finalPath, { data: { silent } });
 	};
 
 	const deleteManyService = (ids: (string | number)[], silent?: boolean) => {
-		return axios.delete(`${finalIp}/${url}/many/ids`, { data: { silent, ids } });
+		const isMock = url.startsWith('api/') || url.startsWith('/api/');
+		const finalPath = isMock ? `/${url.replace(/^\//, '')}/many/ids` : `${finalIp}/${url}/many/ids`;
+		return axios.delete(finalPath, { data: { silent, ids } });
 	};
 
 	const getAllService = (payload?: { condition?: any; sort?: any }, path?: string) => {
-		return axios.get(`${finalIp}/${url}/${path || 'many'}`, { params: payload });
+		const isMock = url.startsWith('api/') || url.startsWith('/api/');
+		const finalPath = isMock ? `/${url.replace(/^\//, '')}/${path || 'many'}` : `${finalIp}/${url}/${path || 'many'}`;
+		return axios.get(finalPath, { params: payload });
 	};
 
 	const getByIdService = (id: string | number) => {
-		return axios.get(`${finalIp}/${url}/${id}`);
+		const isMock = url.startsWith('api/') || url.startsWith('/api/');
+		const finalPath = isMock ? `/${url.replace(/^\//, '')}/${id}` : `${finalIp}/${url}/${id}`;
+		return axios.get(finalPath);
 	};
 
 	const getImportHeaders = () => {

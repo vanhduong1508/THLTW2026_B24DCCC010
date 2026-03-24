@@ -13,10 +13,10 @@ import {
 	Tag,
 	TimePicker,
 } from 'antd';
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { useModel } from 'umi';
 
-const TrangLichHen: React.FC = () => {
+const TrangLichHen = () => {
 	const { dsNhanVien, dsDichVu, dsLichHen, setDsLichHen, kiemTraTrungLich } = useModel('booking');
 	const [hienModal, setHienModal] = useState(false);
 	const [form] = Form.useForm();
@@ -109,7 +109,7 @@ const TrangLichHen: React.FC = () => {
 							Hoàn thành
 						</Button>
 					)}
-					{/* Chỉ cho phép hủy nếu trạng thái KHÁC COMPLETED và KHÁC CANCELLED */}
+
 					{l.trangThai !== QuanLyDatLich.TrangThaiLichHen.CANCELLED &&
 						l.trangThai !== QuanLyDatLich.TrangThaiLichHen.COMPLETED && (
 							<Popconfirm
