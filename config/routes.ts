@@ -1,4 +1,4 @@
-﻿export default [
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -167,6 +167,34 @@
 				path: '/van-bang/tra-cuu',
 				name: 'Tra cứu văn bằng',
 				component: './th04/TraCuu',
+			},
+		],
+	},
+
+	{
+		path: '/thuc-hanh-05',
+		name: 'Thực hành 05 - Quản lý CLB',
+		icon: 'TeamOutlined',
+		routes: [
+			{
+				path: '/thuc-hanh-05/cau-lac-bo',
+				name: 'Danh sách CLB',
+				component: './th05/CauLacBo',
+			},
+			{
+				path: '/thuc-hanh-05/dang-ky',
+				name: 'Đơn đăng ký',
+				component: './th05/DangKy',
+			},
+			{
+				path: '/thuc-hanh-05/thanh-vien',
+				name: 'Thành viên CLB',
+				component: './th05/ThanhVien',
+			},
+			{
+				path: '/thuc-hanh-05/thong-ke',
+				name: 'Báo cáo thống kê',
+				component: './th05/ThongKe',
 			},
 		],
 	},

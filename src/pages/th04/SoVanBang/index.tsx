@@ -5,7 +5,7 @@ import { useModel } from 'umi';
 import Form from './components/Form';
 
 const SoVanBangPage = () => {
-	const { getModel, page, limit, deleteModel, handleEdit } = useModel('vanbang.sovanbang');
+	const { page, limit, deleteModel, handleEdit } = useModel('vanbang.sovanbang');
 
 	const columns: any[] = [
 		{
@@ -40,7 +40,7 @@ const SoVanBangPage = () => {
 					</Tooltip>
 					<Tooltip title='Xóa'>
 						<Popconfirm
-							onConfirm={() => deleteModel(record._id, getModel)}
+							onConfirm={() => deleteModel(record._id)}
 							title='Bạn có chắc chắn muốn xóa sổ văn bằng này?'
 							placement='topLeft'
 						>
