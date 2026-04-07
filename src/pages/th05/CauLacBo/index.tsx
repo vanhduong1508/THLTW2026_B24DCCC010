@@ -19,8 +19,8 @@ const CauLacBoPage = () => {
 			title: 'Tên câu lạc bộ',
 			dataIndex: 'ten',
 			width: 250,
-			filterType: 'string', // Cho phép tìm kiếm
-			sortable: true, // Cho phép sort
+			filterType: 'string',
+			sortable: true,
 		},
 		{
 			title: 'Ngày thành lập',

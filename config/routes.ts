@@ -200,6 +200,39 @@ export default [
 	},
 
 	{
+		path: '/thuc-hanh-06',
+		name: 'Thực hành 06 - Lập kế hoạch du lịch',
+		icon: 'CompassOutlined',
+		routes: [
+			{
+				path: '/thuc-hanh-06/kham-pha',
+				name: 'Khám phá',
+				component: './th06/KhamPha',
+			},
+			{
+				path: '/thuc-hanh-06/lich-trinh',
+				name: 'Lịch trình',
+				component: './th06/LichTrinh',
+			},
+			{
+				path: '/thuc-hanh-06/ngan-sach',
+				name: 'Ngân sách',
+				component: './th06/NganSach',
+			},
+			{
+				path: '/thuc-hanh-06/admin-diem-den',
+				name: 'QL Điểm đến',
+				component: './th06/AdminDiemDen',
+			},
+			{
+				path: '/thuc-hanh-06/admin-thong-ke',
+				name: 'Thống kê',
+				component: './th06/AdminThongKe',
+			},
+		],
+	},
+
+	{
 		path: '/notification',
 		routes: [
 			{
