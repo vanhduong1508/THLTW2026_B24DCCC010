@@ -57,6 +57,13 @@ export default [
 	// },
 
 	{
+		path: '/quan-ly-khoa-hoc',
+		name: 'KTGK - Quản lý khóa học',
+		icon: 'BookOutlined',
+		component: './KTGK',
+	},
+
+	{
 		path: '/thuc-hanh-01',
 		name: 'Thực hành 01',
 		icon: 'ReadOutlined',
