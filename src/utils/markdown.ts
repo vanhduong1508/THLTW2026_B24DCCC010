@@ -6,7 +6,6 @@ export function parseMarkdown(markdown: string): string {
 	if (!markdown) return '';
 
 	const html = markdown
-		// Headings
 		.replace(/^### (.*)$/gm, '<h3>$1</h3>')
 		.replace(/^## (.*)$/gm, '<h2>$1</h2>')
 		.replace(/^# (.*)$/gm, '<h1>$1</h1>')
