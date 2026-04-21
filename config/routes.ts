@@ -240,6 +240,40 @@ export default [
 	},
 
 	{
+		path: '/thuc-hanh-07',
+		name: 'Thực hành 07 - Blog Cá nhân',
+		icon: 'SolutionOutlined',
+		routes: [
+			{
+				path: '/thuc-hanh-07/blog',
+				name: 'Blog',
+				component: './th07/Blog',
+			},
+			{
+				path: '/thuc-hanh-07/blog/:slug',
+				name: 'Chi tiết bài viết',
+				component: './th07/BlogDetail',
+				hideInMenu: true,
+			},
+			{
+				path: '/thuc-hanh-07/about',
+				name: 'Giới thiệu',
+				component: './th07/About',
+			},
+			{
+				path: '/thuc-hanh-07/admin-posts',
+				name: 'Quản lý bài viết',
+				component: './th07/Admin/Posts',
+			},
+			{
+				path: '/thuc-hanh-07/admin-tags',
+				name: 'Quản lý thẻ',
+				component: './th07/Admin/Tags',
+			},
+		],
+	},
+
+	{
 		path: '/notification',
 		routes: [
 			{

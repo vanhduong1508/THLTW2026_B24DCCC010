@@ -51,7 +51,7 @@ export default () => {
 		setFormSubmiting(true);
 		try {
 			const data = await getAllModel();
-			const newData = data.map((item) => (item._id === id ? { ...item, ...payload } : item));
+			const newData = data.map((item: any) => (item._id === id ? { ...item, ...payload } : item));
 			localStorage.setItem(KEY, JSON.stringify(newData));
 			message.success('Cập nhật thành công');
 			getAllModel();
@@ -66,7 +66,7 @@ export default () => {
 		setLoading(true);
 		try {
 			const data = await getAllModel();
-			const newData = data.filter((item) => item._id !== id);
+			const newData = data.filter((item: any) => item._id !== id);
 			localStorage.setItem(KEY, JSON.stringify(newData));
 			message.success('Xóa thành công');
 			getAllModel();
