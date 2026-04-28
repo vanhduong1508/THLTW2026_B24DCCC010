@@ -5,7 +5,7 @@ import moment from 'moment';
 import { useEffect, useMemo } from 'react';
 import { useHistory, useModel, useParams } from 'umi';
 
-const { Title, Text, Paragraph } = Typography;
+const { Title, Text } = Typography;
 
 const BlogDetailPage = () => {
 	const { slug } = useParams<{ slug: string }>();

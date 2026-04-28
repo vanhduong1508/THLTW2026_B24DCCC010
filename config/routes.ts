@@ -274,6 +274,38 @@ export default [
 	},
 
 	{
+		path: '/fitness',
+		name: 'Thực hành 08 - Theo dõi sức khỏe',
+		icon: 'HeartOutlined',
+		routes: [
+			{
+				path: '/fitness/dashboard',
+				name: 'Dashboard',
+				component: './th08/Dashboard',
+			},
+			{
+				path: '/fitness/workout-log',
+				name: 'Nhật ký tập luyện',
+				component: './th08/WorkoutLog',
+			},
+			{
+				path: '/fitness/health-log',
+				name: 'Chỉ số sức khỏe',
+				component: './th08/HealthLog',
+			},
+			{
+				path: '/fitness/goals',
+				name: 'Quản lý mục tiêu',
+				component: './th08/GoalManagement',
+			},
+			{
+				path: '/fitness/exercises',
+				name: 'Thư viện bài tập',
+				component: './th08/ExerciseLibrary',
+			},
+		],
+	},
+	{
 		path: '/notification',
 		routes: [
 			{
