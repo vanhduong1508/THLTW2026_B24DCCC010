@@ -3,7 +3,7 @@ declare namespace TH08 {
 		id: string;
 		date: string;
 		type: 'Cardio' | 'Strength' | 'Yoga' | 'HIIT' | 'Other';
-		duration: number; // in minutes
+		duration: number;
 		calories: number;
 		notes?: string;
 		status: 'Completed' | 'Missed';
@@ -12,10 +12,10 @@ declare namespace TH08 {
 	export interface HealthMetric {
 		id: string;
 		date: string;
-		weight: number; // kg
-		height: number; // cm
+		weight: number;
+		height: number;
 		bmi: number;
-		heartRate: number; // bpm
+		heartRate: number;
 		sleepHours: number;
 	}
 

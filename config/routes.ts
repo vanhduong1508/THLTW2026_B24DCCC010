@@ -306,6 +306,28 @@ export default [
 		],
 	},
 	{
+		path: '/thuc-hanh-09',
+		name: 'Thực hành 09 - Kanban Board',
+		icon: 'ProjectOutlined',
+		routes: [
+			{
+				path: '/thuc-hanh-09/dashboard',
+				name: 'Dashboard',
+				component: './th09/Dashboard',
+			},
+			{
+				path: '/thuc-hanh-09/kanban',
+				name: 'Kanban Board',
+				component: './th09/KanbanBoard',
+			},
+			{
+				path: '/thuc-hanh-09/tasks',
+				name: 'Danh sách Task',
+				component: './th09/TaskList',
+			},
+		],
+	},
+	{
 		path: '/notification',
 		routes: [
 			{
